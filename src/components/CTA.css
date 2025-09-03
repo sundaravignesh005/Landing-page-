@@ -1,0 +1,6 @@
+.cta { position: relative; overflow: hidden; margin: 48px 0; border-radius: 16px; background: linear-gradient(135deg, rgba(124,92,255,0.14), rgba(42,209,227,0.12)); border: 1px solid rgba(0,0,0,0.08); text-align: center; }
+.cta-inner { padding: 36px 16px; }
+.cta h2 { margin: 0 0 8px; font-size: 28px; }
+.cta p { margin: 0 0 14px; color: #555; }
+.shine { position: absolute; inset: 0; background: radial-gradient(400px 120px at 20% -10%, rgba(255,255,255,0.18), transparent 60%), radial-gradient(300px 160px at 80% 110%, rgba(255,255,255,0.12), transparent 60%); pointer-events: none; }
+
